@@ -62,6 +62,7 @@ Once the player reaches a certain number of points, an upgrade menu appears. The
   * Bullet.sks - defines the bullets' appearance and physical properties
   * UpgradeScreen.sks - defines the appearance and objects relating to the upgrade screen
   * Tutorial.sks - defines the appearance of the control tutorial
+  * MainMenu.sks (optional) - intro scene that has a play button
 
 [Back to top ^](#)
 

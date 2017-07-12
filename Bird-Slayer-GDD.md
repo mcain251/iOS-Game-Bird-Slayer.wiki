@@ -13,7 +13,6 @@
     * [Week 3](#week-3)
     * [Week 4](#week-4)
     * [Week 5](#week-5)
-    * [Week 6](#week-6)
 
 ---
 
@@ -70,25 +69,19 @@ Once the player reaches a certain number of points, an upgrade menu appears. The
 
 ### MVP Milestones
 
-#### Day 1
-_core mechanics_
-* make controls
-* design basic objects
-* design basic hero and enemy functionality
-* add scoring
+#### Week 1
+* Designing the GameScene and relevant objects, as well as initial controls and scoring. Make the code efficient and malleable for future changes and balancing.
 
-#### Day 2
-_game-feel polish_
-* integrate upgrades
-* balance score
-* add different enemies
-* add difficulty scaling
+#### Week 2
+* Filling out menu functionality, as well as other transition screens. Add simple, non-sprite-specific animations. Polish control scheme.
 
-#### Day 3
-_aesthetics_
-* make art assets
-* make animations
-* integrate art
-(actual - add different enemies and add difficulty scaling on top of aesthetics)
+#### Week 3
+* Create art assets. User test the control the user has over the game and the upgrade technique. Start on sprite-specific animations, sound effects and music.
+
+#### Week 4
+* Create sprite-specific animations. Add sound effects and music.
+
+#### Week 5
+* Finish art assets and sound if necessary. Add extra stretch features if there's time. Submit on Wednesday.
 
 [Back to top ^](#)
